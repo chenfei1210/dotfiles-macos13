@@ -1,0 +1,17 @@
+# ZSH plugin
+## MacPorts share dir
+PORT_SHARE="/opt/local/share"
+## autosuggestions
+source "$PORT_SHARE/zsh-autosuggestions/zsh-autosuggestions.zsh"
+## history substring search
+source "$PORT_SHARE/zsh-history-substring-search/zsh-history-substring-search.zsh"
+bindkey '^[[A' history-substring-search-up
+bindkey '^[[B' history-substring-search-down
+## syntax highlighting
+source "$PORT_SHARE/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
+
+# starship
+eval "$(starship init zsh)"
+
+# alias
+alias dotfiles='chezmoi'

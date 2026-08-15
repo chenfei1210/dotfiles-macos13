@@ -1,0 +1,6 @@
+gui:
+  language: 'zh-CN'
+git:
+  diffRenderers:
+    - colorArg: always
+      command: delta
